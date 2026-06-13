@@ -1,0 +1,29 @@
+{
+  "name": "index-db",
+  "version": "1.0.0",
+  "description": "The implementation for integrating with index-db in browsers",
+  "keywords": [
+    "index-db"
+  ],
+  "homepage": "https://github.com/pouria1370/index-db#readme",
+  "bugs": {
+    "url": "https://github.com/pouria1370/index-db/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/pouria1370/index-db.git"
+  },
+  "license": "MIT",
+  "author": "pouria kalantari",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "build": "rollup -c"
+  },
+  "devDependencies": {
+    "rollup": "^4.61.1",
+    "rollup-plugin-delete": "^3.0.2",
+    "rollup-plugin-typescript2": "^0.37.0",
+    "typescript": "^6.0.3"
+  }
+}
